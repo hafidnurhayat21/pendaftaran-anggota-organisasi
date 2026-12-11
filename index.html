@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pendaftaran Anggota — Himpunan Mahasiswa Sistem Informasi (HIMSI)</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a href="#profil" class="brand">HIMSI<span>Connect</span></a>
+            <nav aria-label="Navigasi Utama">
+                <ul class="nav-list">
+                    <li><a href="#profil">Profil</a></li>
+                    <li><a href="#kegiatan">Kegiatan</a></li>
+                    <li><a href="#tujuan">Tujuan</a></li>
+                    <li><a href="#pendaftaran" class="nav-cta">Daftar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="profil" class="section hero">
+            <div class="container">
+                <span class="badge">Open Recruitment Anggota Baru</span>
+                <h1>Wadah Kolaborasi &amp; Pengembangan Diri Mahasiswa</h1>
+                <p class="lead">
+                    Himpunan Mahasiswa Sistem Informasi (HIMSI) merupakan organisasi kemahasiswaan yang berfokus pada
+                    penguatan kompetensi teknologi informasi, manajemen proyek, kepemimpinan, serta kontribusi nyata
+                    bagi lingkungan kampus dan masyarakat.
+                </p>
+                <div class="hero-actions">
+                    <a href="#pendaftaran" class="btn btn-primary">Isi Formulir Pendaftaran</a>
+                    <a href="#kegiatan" class="btn btn-secondary">Lihat Kegiatan</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="kegiatan" class="section">
+            <div class="container">
+                <h2>Informasi Kegiatan</h2>
+                <p class="section-desc">Program kerja rutin dan agenda unggulan yang diikuti seluruh anggota.</p>
+                <div class="grid-3">
+                    <article class="card">
+                        <h3>Workshop &amp; Bootcamp Teknis</h3>
+                        <p>Pelatihan pengembangan web, analisis data, tata kelola TI, dan praktik studi kasus bersama
+                            mentor.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Seminar &amp; Diskusi Ilmiah</h3>
+                        <p>Forum berbagi wawasan seputar tren industri digital, riset mahasiswa, dan kesiapan karier.
+                        </p>
+                    </article>
+                    <article class="card">
+                        <h3>Pengabdian &amp; Kolaborasi Kampus</h3>
+                        <p>Pendampingan literasi digital dan kegiatan kolaboratif antar-organisasi kemahasiswaan.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="tujuan" class="section alt-bg">
+            <div class="container">
+                <h2>Tujuan Organisasi</h2>
+                <ul class="goal-list">
+                    <li><strong>Mengembangkan Potensi Akademik &amp; Teknis:</strong> Mendorong anggota menguasai
+                        keterampilan analisis, perancangan sistem, dan kerja tim.</li>
+                    <li><strong>Membentuk Jiwa Kepemimpinan:</strong> Melatih perencanaan program kerja, komunikasi
+                        publik, dan tanggung jawab organisasi.</li>
+                    <li><strong>Memperluas Jejaring Kolaborasi:</strong> Membangun relasi positif antar-angkatan, dosen,
+                        alumni, dan komunitas mahasiswa.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="pendaftaran" class="section">
+            <div class="container form-container">
+                <h2>Formulir Pendaftaran Anggota Baru</h2>
+                <p class="section-desc">Lengkapi seluruh kolom di bawah ini dengan data yang valid.</p>
+
+                <div id="alertBox" class="alert hidden" role="alert" aria-live="polite"></div>
+
+                <form id="formPendaftaran" novalidate>
+                    <div class="form-group">
+                        <label for="namaLengkap">Nama Lengkap <span class="req">*</span></label>
+                        <input type="text" id="namaLengkap" name="namaLengkap" placeholder="Contoh: Raka Pratama" />
+                        <small class="error-msg" id="errNama"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="nim">NIM <span class="req">*</span></label>
+                        <input type="text" id="nim" name="nim" placeholder="Contoh: 231011400123" />
+                        <small class="error-msg" id="errNim"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email <span class="req">*</span></label>
+                        <input type="email" id="email" name="email"
+                            placeholder="Contoh: raka.pratama@mahasiswa.ac.id" />
+                        <small class="error-msg" id="errEmail"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="programStudi">Program Studi <span class="req">*</span></label>
+                        <select id="programStudi" name="programStudi">
+                            <option value="">-- Pilih Program Studi --</option>
+                            <option value="Sistem Informasi">Sistem Informasi</option>
+                            <option value="Teknik Informatika">Teknik Informatika</option>
+                            <option value="Manajemen">Manajemen</option>
+                            <option value="Akuntansi">Akuntansi</option>
+                        </select>
+                        <small class="error-msg" id="errProdi"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="alasanBergabung">Alasan Bergabung <span class="req">*</span></label>
+                        <textarea id="alasanBergabung" name="alasanBergabung" rows="4"
+                            placeholder="Ceritakan motivasi dan kontribusi yang ingin Anda berikan..."></textarea>
+                        <small class="error-msg" id="errAlasan"></small>
+                    </div>
+
+                    <button type="submit" id="btnDaftar" class="btn btn-primary btn-full">Daftar Sekarang</button>
+                </form>
+
+                <section id="daftarPendaftarSection" class="registrant-box hidden" aria-label="Rekap Pendaftar">
+                    <h3>Pendaftar Tercatat (<span id="jumlahPendaftar">0</span>)</h3>
+                    <ul id="listPendaftar" class="registrant-list"></ul>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-wrapper">
+            <p>&copy; <span id="tahunSekarang">2026</span> Himpunan Mahasiswa Sistem Informasi. Seluruh hak cipta
+                dilindungi.</p>
+            <p>Sekretariat: Gedung Kemahasiswaan Lt. 2 • Email: himsi@kampus.ac.id</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
